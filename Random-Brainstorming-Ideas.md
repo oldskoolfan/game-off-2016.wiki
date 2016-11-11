@@ -13,7 +13,7 @@ you're 'insane' because they deleted your 'i am a robot and I know I'm a machine
 * where you start, whatever boss/enemy you fight first drops stuff that can be used to modify the main character's weaponry
 * you 'hack' them using the stuff you get from the monsters/enemies to get the desired ability/attack type
 * bots have battery power. if they hit you, your battery decreases... they attack via whatever type of item they might drop... for the 'sword' like weapon, they probably have some kind of energy based cutting implement. for the 'bow' some kind of laser gun. and for 'magic' they might have something that does area damage... like a thrown chip that acts like a lobbed ball of electricity
-* 3 enemy types
+* 3 enemy types:
     1. The Bladebeam Enforcer - a stocky typical 'human build' like android... Very much a traditional sort with a long tailcoat. This was Null's 'version class' before they were infected
     2. the Photon gun Sentinel. obviously the gunner type with a long twin tailed shirt... their pattern is rectangles. the Enforcer's pattern is triangles. The build of that one is more lanky and smooth, with 'satyr' type legs for optimum stability
-    3. 
+    3. the gyrospark defender. They have wheels on their feet and they pivot like a turret... Lobbing static chips
