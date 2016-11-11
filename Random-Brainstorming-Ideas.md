@@ -17,3 +17,4 @@ you're 'insane' because they deleted your 'i am a robot and I know I'm a machine
     1. The Bladebeam Enforcer - a stocky typical 'human build' like android... Very much a traditional sort with a long tailcoat. This was Null's 'version class' before they were infected
     2. the Photon gun Sentinel. obviously the gunner type with a long twin tailed shirt... their pattern is rectangles. the Enforcer's pattern is triangles. The build of that one is more lanky and smooth, with 'satyr' type legs for optimum stability
     3. the gyrospark defender. They have wheels on their feet and they pivot like a turret... Lobbing static chips
+* Looting defeated enemies can yield crafting items as well as backstory lore
