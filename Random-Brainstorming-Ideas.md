@@ -11,6 +11,7 @@ you're 'insane' because they deleted your 'i am a robot and I know I'm a machine
 
 ## Mechanics-related
 * where you start, whatever boss/enemy you fight first drops stuff that can be used to modify the main character's weaponry
+     * dead robots in first room to loot
 * you 'hack' them using the stuff you get from the monsters/enemies to get the desired ability/attack type
 * bots have battery power. if they hit you, your battery decreases... they attack via whatever type of item they might drop... for the 'sword' like weapon, they probably have some kind of energy based cutting implement. for the 'bow' some kind of laser gun. and for 'magic' they might have something that does area damage... like a thrown chip that acts like a lobbed ball of electricity
 * 3 enemy types:
